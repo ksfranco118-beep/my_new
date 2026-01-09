@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #8B5CF6 0%, #4F46E5 50%, #FCD34D 100%);
+}
+
+@layer base {
+  body { @apply overflow-x-hidden; }
+}
+
+.text-gradient {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card-3d-wrap {
+  perspective: 1000px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { @apply bg-slate-100 dark:bg-slate-900; }
+::-webkit-scrollbar-thumb { 
+  background: linear-gradient(#8B5CF6, #FCD34D); 
+  border-radius: 10px;
+}
